@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19T00:00:37.173506+00:00",
+  "generated": "2026-11-22T05:44:31.047072+00:00",
   "brand": "UPRT+",
   "title": "Article series",
   "subtitle": "Programmed coverage across oil & gas, power, and data — full reads on Substack",
@@ -30,7 +30,7 @@
    ],
    "accent": "#FF3DB0",
    "substack_home": "https://uprightdigital.substack.com",
-   "updated": "2026-11-17"
+   "updated": "2026-11-19"
   },
   {
    "id": "clearsync-connect",
@@ -52,6 +52,28 @@
   }
  ],
  "articles": [
+  {
+   "id": "dc-040",
+   "series_id": "desert-capital",
+   "title": "Can Abu Dhabi Grow Its Factories Without Growing Their Footprint?",
+   "display_title": "Can Abu Dhabi Grow Its Factories Without Growing Their Footprint?",
+   "one_liner": "",
+   "summary_bullets": [],
+   "date": "2026-11-19",
+   "read_min": 5,
+   "verticals": [
+    "Oil & Gas",
+    "Middle East"
+   ],
+   "substack_url": "https://uprightdigital.substack.com/p/can-abu-dhabi-grow-its-factories",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/1edaf1e7-bb96-47a4-bd2e-047a652c3def_5000x2626.png",
+   "thumb_label": "DC",
+   "start_here": false,
+   "featured": false,
+   "paired_episode_id": "",
+   "needs_editorial": true,
+   "_excerpt": "At ADIPEC, the Department of Energy showed audit findings from 100 industrial facilities. They point to a way through the decarbonization dilemma, and to how far there is still to go. For four years I"
+  },
   {
    "id": "dc-039",
    "series_id": "desert-capital",
