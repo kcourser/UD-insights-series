@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-21T04:40:16.210338+00:00",
+  "generated": "2026-12-22T13:40:49.978874+00:00",
   "brand": "UPRT+",
   "title": "Article series",
   "subtitle": "Programmed coverage across oil & gas, power, and data — full reads on Substack",
@@ -30,7 +30,7 @@
    ],
    "accent": "#FF3DB0",
    "substack_home": "https://uprightdigital.substack.com",
-   "updated": "2026-12-11"
+   "updated": "2026-12-21"
   },
   {
    "id": "clearsync-connect",
@@ -52,6 +52,28 @@
   }
  ],
  "articles": [
+  {
+   "id": "dc-046",
+   "series_id": "desert-capital",
+   "title": "How Will the UAE Become Chokepoint-Proof?",
+   "display_title": "How Will the UAE Become Chokepoint-Proof?",
+   "one_liner": "",
+   "summary_bullets": [],
+   "date": "2026-12-21",
+   "read_min": 4,
+   "verticals": [
+    "Oil & Gas",
+    "Middle East"
+   ],
+   "substack_url": "https://uprightdigital.substack.com/p/how-will-the-uae-become-chokepoint",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/e6e65eab-72c3-4fd8-a513-5bf3b4028319_5000x2626.png",
+   "thumb_label": "DC",
+   "start_here": false,
+   "featured": false,
+   "paired_episode_id": "",
+   "needs_editorial": true,
+   "_excerpt": "A second pipeline to Fujairah, due in 2027, will nearly double the oil the UAE can ship without passing through the Strait of Hormuz. In February 2026, the UAE pumped 3.47 million barrels of crude a d"
+  },
   {
    "id": "dc-044",
    "series_id": "desert-capital",
